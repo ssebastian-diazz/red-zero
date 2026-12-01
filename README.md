@@ -4,7 +4,7 @@
 
 Red Zero trabaja solo con metadatos. No descarga, abre ni analiza los datos. Las recomendaciones se basan en la información que publican los portales y en las mediciones propias del índice.
 
-Documentación de la API en [redzero.osstudio.com.mx](https://redzero.osstudio.com.mx). Desarrollado por [OS Studio](https://osstudio.com.mx).
+Más información en [redzero.osstudio.com.mx](https://redzero.osstudio.com.mx). Desarrollado por [OS Studio](https://osstudio.com.mx).
 
 ## Instalación
 
@@ -44,3 +44,7 @@ Cualquier consulta sobre datos de México, por ejemplo «ingreso laboral en Mont
 Para una tesis o investigación, Red Zero crea dos archivos. `red-zero/proyecto.md` contiene la pregunta, el alcance y los criterios de búsqueda. `red-zero/fuentes.md` contiene cada fuente con su ajuste al proyecto y sus citas en APA y BibTeX. En sesiones posteriores, el proyecto se retoma desde esos archivos.
 
 Red Zero escribe únicamente dentro de `red-zero/`.
+
+## Licencia
+
+MIT. El índice, la API y el servidor de Red Zero no forman parte de este repositorio ni de esta licencia.
