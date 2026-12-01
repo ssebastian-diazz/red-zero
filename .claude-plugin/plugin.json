@@ -1,0 +1,18 @@
+{
+  "name": "red-zero",
+  "version": "0.1.0",
+  "description": "Bibliotecario de datos abiertos de México. Encuentra datasets públicos con su evidencia, liga, licencia y cita, y guarda las fuentes de un proyecto de investigación.",
+  "author": {
+    "name": "OS Studio",
+    "url": "https://osstudio.com.mx"
+  },
+  "homepage": "https://redzero.osstudio.com.mx",
+  "repository": "https://github.com/ssebastian-diazz/red-zero",
+  "keywords": [
+    "datos abiertos",
+    "México",
+    "datasets",
+    "investigación",
+    "mcp"
+  ]
+}

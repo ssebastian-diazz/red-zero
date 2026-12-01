@@ -1,0 +1,11 @@
+{
+  "name": "red-zero",
+  "owner": { "name": "OS Studio", "url": "https://osstudio.com.mx" },
+  "plugins": [
+    {
+      "name": "red-zero",
+      "source": "./",
+      "description": "Bibliotecario de datos abiertos de México, con el conector de Red Zero y su método."
+    }
+  ]
+}

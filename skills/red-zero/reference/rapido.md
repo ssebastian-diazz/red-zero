@@ -1,0 +1,24 @@
+# Modo rápido
+
+Para una consulta suelta: «datos de agua potable por municipio», «cuánto gana la gente en Monterrey».
+
+1. **Busca de inmediato, sin preguntar.**
+2. **Haz al menos 3 búsquedas distintas** con `buscar` antes de responder, aunque la primera parezca suficiente:
+   - la frase del usuario corregida y en lenguaje formal («chamba» es trabajo o empleo; corrige las erratas);
+   - la encuesta, el censo o el registro oficial que mediría eso, y la institución que lo publica (ENOE e INEGI para empleo e ingresos; Censo de Población y Vivienda para población; SESNSP para delitos; ENSANUT para salud y nutrición; DENUE para negocios);
+   - otras palabras para lo mismo, o las siglas.
+3. **Lugar.** Si la consulta nombra un estado o una ciudad principal, pásalo en `lugar`. Usa `nivel`, `unidad` o `metodo` solo después de una búsqueda sin filtros, porque los filtros esconden lo que está marcado «no se sabe».
+4. **Mira los conteos por institución y fuente.** Si la consulta cae en dos rutas muy distintas, muestra ambas sin elegir por el usuario.
+5. **Abre `ficha` de los 3 a 5 mejores.** Si un resultado solo coincidió en el título, revisa `columnas` antes de recomendarlo.
+6. **Entrega de 3 a 7 datasets**, del más específico al más general. Por cada uno:
+   - título e institución;
+   - por qué sirve, en una línea;
+   - nivel de evidencia (perfilado, parcial o solo ficha) y sus avisos;
+   - la liga; si el dataset es un paquete con varios archivos, el archivo específico que responde y su liga de descarga.
+
+   Siempre la edición más reciente de la serie; di cuántas hay y de qué años. **Una sola entrada por serie:** nunca recomiendes la misma serie dos veces con años distintos.
+7. **Si no hay nada que responda:**
+   - dilo;
+   - usa `cobertura` para explicar qué cubre el índice;
+   - da hasta 3 datasets cercanos, cada uno marcado «cercano, no responde la pregunta» y con lo que lo distingue (lugar, tema o periodo).
+8. **Cierra con una sola oferta:** «Si esto es para un proyecto, puedo iniciarlo y guardar estas fuentes». No la repitas en la misma conversación.

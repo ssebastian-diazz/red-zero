@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "red-zero": {
+      "type": "http",
+      "url": "https://redzero.osstudio.com.mx/mcp"
+    }
+  }
+}
