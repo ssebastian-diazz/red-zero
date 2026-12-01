@@ -43,7 +43,7 @@ Cualquier consulta sobre datos de México, por ejemplo «ingreso laboral en Mont
 
 Para una tesis o investigación, Red Zero crea dos archivos. `red-zero/proyecto.md` contiene la pregunta, el alcance y los criterios de búsqueda. `red-zero/fuentes.md` contiene cada fuente con su ajuste al proyecto y sus citas en APA y BibTeX. En sesiones posteriores, el proyecto se retoma desde esos archivos.
 
-Red Zero escribe únicamente dentro de `red-zero/`.
+El método indica al asistente escribir únicamente dentro de `red-zero/` y no modificar ni eliminar otros archivos. Red Zero no escribe archivos por sí mismo; los permisos de escritura los controla el cliente de IA.
 
 ## Licencia
 
