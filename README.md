@@ -2,7 +2,7 @@
 
 Índice de datos abiertos de México para asistentes de IA. Red Zero localiza datasets públicos en 8 fuentes oficiales y entrega, por cada uno, su nivel de evidencia, liga de descarga, licencia y cita. En proyectos de investigación, registra las fuentes en la carpeta `red-zero/` del proyecto.
 
-Red Zero trabaja solo con metadatos. No descarga, abre ni analiza los datos. Las recomendaciones se basan en la información que publican los portales y en las mediciones propias del índice.
+Red Zero responde sobre los datos, no con los datos. Indica qué existe, dónde está y cómo es por dentro (columnas, claves de lugar y tiempo, nivel geográfico, periodo y evidencia). No descarga, abre ni analiza los datos. Las recomendaciones se basan en la información que publican los portales y en las mediciones propias del índice.
 
 Más información en [redzero.osstudio.com.mx](https://redzero.osstudio.com.mx). Desarrollado por [OS Studio](https://osstudio.com.mx).
 
