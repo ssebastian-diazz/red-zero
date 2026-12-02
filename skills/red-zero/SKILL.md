@@ -2,7 +2,7 @@
 name: red-zero
 description: Úsala antes de responder de memoria o de buscar en la web cualquier pregunta sobre datos, cifras, estadísticas, precios, salarios, encuestas, censos o fuentes de México, incluidas las de «por qué» y «cuánto» (por ejemplo «por qué subió la tortilla», «cuánto gana la gente en Monterrey», «tipo de cambio histórico»). Encuentra datasets públicos con su evidencia, liga, licencia y cita usando el conector de Red Zero. También para iniciar, retomar u organizar las fuentes de una tesis o proyecto, y siempre que la carpeta de trabajo tenga red-zero/proyecto.md.
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
   author: OS Studio
 ---
 

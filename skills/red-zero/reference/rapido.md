@@ -6,7 +6,8 @@ Para una consulta suelta: «datos de agua potable por municipio», «cuánto gan
 2. **Haz al menos 3 búsquedas distintas** con `buscar` antes de responder, aunque la primera parezca suficiente:
    - la frase del usuario corregida y en lenguaje formal («chamba» es trabajo o empleo; corrige las erratas);
    - la encuesta, el censo o el registro oficial que mediría eso, y la institución que lo publica (ENOE e INEGI para empleo e ingresos; Censo de Población y Vivienda para población; SESNSP para delitos; ENSANUT para salud y nutrición; DENUE para negocios);
-   - otras palabras para lo mismo, o las siglas.
+   - otras palabras para lo mismo, o las siglas;
+   - **lo que se necesita, no solo el tema.** Si la pregunta pide un tipo de dato, una búsqueda con el tema más ese tipo de dato en palabras: «coordenadas latitud longitud ubicación» para cercanía o mapas, «municipio» para comparar municipios, «serie anual» o «mensual» para tendencias. Ejemplo: «qué tan cerca queda una clínica» se busca también como «clínicas centros de salud coordenadas».
 3. **Lugar.** Si la consulta nombra un estado o una ciudad principal, pásalo en `lugar`. Usa `nivel`, `unidad` o `metodo` solo después de una búsqueda sin filtros, porque los filtros esconden lo que está marcado «no se sabe».
 4. **Mira los conteos por institución y fuente.** Si la consulta cae en dos rutas muy distintas, muestra ambas sin elegir por el usuario.
 5. **Abre `ficha` de los 3 a 5 mejores.** Si un resultado solo coincidió en el título, revisa `columnas` antes de recomendarlo.
